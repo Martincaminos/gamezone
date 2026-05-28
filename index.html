@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>GameZone | Registro Gamer</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- FUENTE -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+
+    <header>
+      <div class="logo">🎮 GameZone</div>
+
+      <nav>
+        <a href="#inicio">Inicio</a>
+
+        <a href="#jugadores">Jugadores</a>
+
+        <a href="#torneos">Torneos</a>
+
+        <a href="#top-players"> Top Players </a>
+
+        <a href="#about"> Sobre Nosotros </a>
+
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero" id="inicio">
+      <div class="hero-contenido">
+        <h1>Bienvenido Gamer</h1>
+
+        <p>Unite a la mejor comunidad gamer del momento.</p>
+
+        <a href="#jugadores" class="btn"> Registrarse </a>
+      </div>
+    </section>
+
+    <!-- JUGADORES -->
+
+    <section class="jugadores" id="jugadores">
+      <div class="formulario">
+        <h2>Registro Gamer</h2>
+
+        <form action="#">
+          <!-- NICKNAME -->
+
+          <div class="grupo">
+            <label for="nickname"> Nickname </label>
+
+            <input
+              type="text"
+              id="nickname"
+              placeholder="Ingrese su nickname"
+            />
+          </div>
+
+          <!-- NOMBRE -->
+
+          <div class="grupo">
+            <label for="nombre"> Nombre completo </label>
+
+            <input type="text" id="nombre" placeholder="Ingrese su nombre" />
+          </div>
+
+          <!-- EDAD -->
+
+          <div class="grupo">
+            <label for="edad"> Edad </label>
+
+            <input type="number" id="edad" placeholder="Ingrese su edad" />
+          </div>
+
+          <!-- JUEGO -->
+
+          <div class="grupo">
+            <label for="juego"> Juego Favorito </label>
+
+            <select id="juego">
+              <option>Valorant</option>
+
+              <option>CS2</option>
+
+              <option>Fortnite</option>
+
+              <option>League of Legends</option>
+
+              <option>Minecraft</option>
+            </select>
+          </div>
+
+          <!-- PLATAFORMA -->
+
+          <div class="grupo">
+            <label> Plataforma </label>
+
+            <div class="radio">
+              <label>
+                <input type="radio" name="plataforma" />
+                PC
+              </label>
+
+              <label>
+                <input type="radio" name="plataforma" />
+                PlayStation
+              </label>
+
+              <label>
+                <input type="radio" name="plataforma" />
+                Xbox
+              </label>
+            </div>
+          </div>
+
+          <!-- RANGO -->
+
+          <div class="grupo">
+            <label for="rango"> Rango </label>
+
+            <input type="text" id="rango" placeholder="Ej: Diamante" />
+          </div>
+
+          <!-- DESCRIPCION -->
+
+          <div class="grupo">
+            <label for="descripcion"> Descripción </label>
+
+            <textarea
+              id="descripcion"
+              rows="5"
+              placeholder="Contanos algo sobre vos"
+            ></textarea>
+          </div>
+
+          <!-- FOTO -->
+
+          <div class="grupo">
+            <label for="foto"> Foto de perfil </label>
+
+            <input type="file" id="foto" />
+          </div>
+
+          <!-- BOTON -->
+
+          <a href="#torneos" class="btn-guardar"> Guardar Perfil </a>
+        </form>
+      </div>
+    </section>
+
+    <!-- TORNEOS -->
+
+    <section class="torneos" id="torneos">
+      <h2>Próximos Torneos</h2>
+
+      <div class="contenedor-cards">
+        <!-- CARD 1 -->
+
+        <div class="card">
+          <h3>Valorant Champions</h3>
+
+          <p>Competí en el torneo competitivo más importante de Valorant.</p>
+
+          <span class="fecha"> 📅 15 Junio 2026 </span>
+        </div>
+
+        <!-- CARD 2 -->
+
+        <div class="card">
+          <h3>CS2 Pro League</h3>
+
+          <p>Demostrá tus habilidades en el shooter táctico más competitivo.</p>
+
+          <span class="fecha"> 📅 22 Junio 2026 </span>
+        </div>
+
+        <!-- CARD 3 -->
+
+        <div class="card">
+          <h3>Fortnite Battle Cup</h3>
+
+          <p>Entrá al Battle Royale y luchá por el primer puesto.</p>
+
+          <span class="fecha"> 📅 30 Junio 2026 </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOP PLAYERS -->
+
+    <section class="top-players" id="top-players">
+      <h2>Top Players</h2>
+
+      <div class="players-grid">
+        <!-- PLAYER 1 -->
+
+        <div class="player-card">
+          <h3>ShadowX</h3>
+
+          <p>🏆 Rank: Inmortal</p>
+
+          <p>🎮 Juego: Valorant</p>
+        </div>
+
+        <!-- PLAYER 2 -->
+
+        <div class="player-card">
+          <h3>Ghost</h3>
+
+          <p>🏆 Rank: Global Elite</p>
+
+          <p>🎮 Juego: CS2</p>
+        </div>
+
+        <!-- PLAYER 3 -->
+
+        <div class="player-card">
+          <h3>Nexus</h3>
+
+          <p>🏆 Rank: Unreal</p>
+
+          <p>🎮 Juego: Fortnite</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESTADISTICAS -->
+
+    <section class="stats" id="stats">
+      <h2>Estadísticas GameZone</h2>
+
+      <div class="stats-grid">
+        <!-- STAT 1 -->
+
+        <div class="stat-card">
+          <h3>+5000</h3>
+
+          <p>Jugadores registrados</p>
+        </div>
+
+        <!-- STAT 2 -->
+
+        <div class="stat-card">
+          <h3>+120</h3>
+
+          <p>Torneos realizados</p>
+        </div>
+
+        <!-- STAT 3 -->
+
+        <div class="stat-card">
+          <h3>+50K</h3>
+
+          <p>Usuarios activos</p>
+        </div>
+
+        <!-- STAT 4 -->
+
+        <div class="stat-card">
+          <h3>24/7</h3>
+
+          <p>Comunidad online</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE NOSOTROS -->
+
+    <section class="about" id="about">
+      <div class="about-contenido">
+        <h2>Sobre GameZone</h2>
+
+        <p>
+          GameZone es una plataforma gamer creada para conectar jugadores
+          competitivos de todo el mundo.
+        </p>
+
+        <p>
+          Organizamos torneos, rankings y eventos esports para brindar una
+          experiencia profesional a la comunidad.
+        </p>
+
+        <p>
+          Nuestra misión es impulsar el gaming competitivo y crear un espacio
+          donde todos puedan demostrar su nivel.
+        </p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer id="contacto">
+      <h2>Contacto</h2>
+
+      <div class="footer-info">
+        <p>📧 gamezone@gmail.com</p>
+
+        <p>📱 +54 9 342 555 555</p>
+      </div>
+
+      <p class="copy">© 2026 GameZone - Todos los derechos reservados</p>
+    </footer>
+  </body>
+</html>
